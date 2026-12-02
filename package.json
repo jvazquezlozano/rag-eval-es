@@ -1,0 +1,28 @@
+{
+  "name": "rag-eval-es",
+  "version": "0.1.0",
+  "description": "Lightweight Retrieval Evaluation (Recall@K, MRR, NDCG@K), Hybrid BM25+Dense RRF, and Spanish Token-Tax / Chunk-Overflow Auditor.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "demo": "node src/cli.ts"
+  },
+  "keywords": [
+    "rag",
+    "retrieval",
+    "evaluation",
+    "bm25",
+    "rrf",
+    "hybrid-search",
+    "spanish-nlp",
+    "embeddings",
+    "mrr",
+    "ndcg"
+  ],
+  "author": "Julio Vázquez Lozano <https://github.com/jvazquezlozano>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
